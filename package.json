@@ -1,0 +1,14 @@
+{
+  "name": "allocator-backend",
+  "version": "0.1.0",
+  "description": "Explainable supervisor allocation for final-year projects (min-cost flow)",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "evaluate": "node scripts/evaluate.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
